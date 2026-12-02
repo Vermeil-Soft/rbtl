@@ -3,7 +3,7 @@ use std::os::windows::io::AsRawSocket;
 /// Disable the "ConnectionReset" errors that might spawn on windows because of virtual udp circuit
 pub fn disable_virtual_udp_circuit(udp_socket: &std::net::UdpSocket) {
     use windows::Win32::Networking::WinSock::{WSAIoctl, SOCKET};
-    use windows::Win32::Foundation::{BOOL};
+    use windows::core::BOOL;
     let socket = udp_socket.as_raw_socket();
     let mut bytes_returned = 0;
     let enable = BOOL::from(&false);

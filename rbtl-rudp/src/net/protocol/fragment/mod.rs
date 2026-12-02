@@ -1,4 +1,6 @@
-use crate::{consts::*, net::{common::{PacketSendError, SeqId}, inner::SocketSecret}};
+use crate::net::common::{PacketSendError, SeqId};
+#[cfg(test)]
+use crate::consts::*;
 use frag_generation::FragmentGenerator;
 
 pub (crate) mod frag_generation;

@@ -8,7 +8,7 @@ use crate::{
     net::{
         common::{PacketSendError, nonce_from_seq_id, SeqId},
         inner::SocketInner,
-        protocol::{fragment::{Fragment, FragmentSetFlags, ack::Ack, build_fragments_from_bytes}, packet::Packet},
+        protocol::fragment::{FragmentSetFlags, ack::Ack, build_fragments_from_bytes},
     }, utils::BoxedSlice
 };
 

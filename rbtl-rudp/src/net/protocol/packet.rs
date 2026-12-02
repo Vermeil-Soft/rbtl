@@ -2,7 +2,7 @@ use byteorder::{BigEndian, ByteOrder};
 use crate::{net::common::SeqId, utils::crc32_hash};
 
 use crate::{
-    utils::{BoxedSlice, OwnedSlice},
+    utils::OwnedSlice,
     consts::*,
     net::protocol::{
         fragment::{Fragment, FragmentSetFlags, ack::AckTiming},

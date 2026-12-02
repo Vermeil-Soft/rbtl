@@ -3,12 +3,11 @@ use std::{
     net::{SocketAddr, UdpSocket, ToSocketAddrs},
     io::{Error as IoError, ErrorKind as IoErrorKind, Result as IoResult},
     sync::Arc,
-    fmt::Display,
     collections::VecDeque,
     time::{Duration, Instant},
 };
 
-use x25519_dalek::{PublicKey, EphemeralSecret, SharedSecret};
+use x25519_dalek::PublicKey;
 
 use rbtl_core::{Event, Status, utils::PingTracker};
 
@@ -20,7 +19,7 @@ use crate::{
         common::{PacketSendError, SocketConfig, SeqId},
         inner::{SocketInner, SocketStatus},
         protocol::{
-            fragment::{ack::Ack, frag_assembly::FragmentAssembler},
+            fragment::frag_assembly::FragmentAssembler,
             packet::{Packet, PacketVariant, UdpBytes},
         },
         sent_data_tracker::SentDataTracker

@@ -1034,4 +1034,5 @@ macro_rules! rbtl_structs {
     }
 }
 
+#[cfg(feature = "default-export")]
 pub (crate) use rbtl_structs;

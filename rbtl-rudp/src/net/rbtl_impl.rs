@@ -3,9 +3,9 @@ use std::{
 };
 
 use crate::{
-    Listener, SocketEvent, Socket, SocketCommon, SocketStatus, SocketShared, SocketIdentity, Error,
+    Listener, Socket, SocketShared, SocketIdentity, Error,
     net::{
-        socket::{SocketKind, SocketCreateConfig},
+        socket::SocketCreateConfig,
         connect_info::ConnectInfo,
         common::{PacketSendError, PacketSendOptions, SocketConfig, ListenerConfig},
     }
